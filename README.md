@@ -3,7 +3,7 @@
 A premium creative portfolio and digital product landing page for **Aicha Creation Studio**, built as a fully static GitHub Pages site.
 
 ## Live Site
-- **URL:** https://aichacreation.com
+- **URL:** https://aichacreations.com
 - **Repo:** https://github.com/appofun/aichacreation
 
 ---
@@ -67,7 +67,7 @@ echo '{"https_enforced":true}' | gh api repos/appofun/aichacreation/pages \
 
 ## DNS Setup (Namecheap)
 
-Add these records for `aichacreation.com`:
+Add these records for `aichacreations.com`:
 
 ```
 A     @    185.199.108.153
@@ -82,7 +82,7 @@ CNAME www  appofun.github.io
 ## How to Edit
 
 ### Change contact email
-Search for `contact@aichacreation.com` in `index.html` and `script.js` — replace with your real email.
+Search for `contact@aichacreations.com` in `index.html` and `script.js` — replace with your real email.
 
 ### Change colors
 Edit the CSS custom properties in `style.css` under `:root`:

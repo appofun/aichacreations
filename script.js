@@ -124,7 +124,7 @@ const HEADER_HEIGHT = 72;
 
     /* Edit this message to match your real contact email */
     alert(
-      'Thank you! Please contact us at contact@aichacreation.com\n\n' +
+      'Thank you! Please contact us at contact@aichacreations.com\n\n' +
       'We will get back to you as soon as possible. ✨'
     );
 
